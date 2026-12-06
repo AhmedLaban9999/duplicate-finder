@@ -1,0 +1,11 @@
+*.aprx
+*.aprx.bak
+*.atbx
+*.gdb/
+*.lock
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+Duplicate_Customers/
+__pycache__/
