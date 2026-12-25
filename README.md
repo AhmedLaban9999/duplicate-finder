@@ -1,6 +1,6 @@
 # Duplicate Customers Finder for ArcGIS Pro
 
-**Version 1.0.0**
+**Version 1.0.1**
 
 Duplicate Customers Finder is an ArcGIS Pro geoprocessing tool that finds customers who exist in your system under **more than one code**: the same shop, with the same or a similar name, at the same place or within a few metres.
 
@@ -334,4 +334,4 @@ flowchart TD
 
 Developed by **Ahmed Laban**, GIS Developer · 01129332652
 
-Duplicate Customers Finder v1.0.0. The tool is distributed for use only; its code is encrypted and may not be modified or redistributed without permission.
+Duplicate Customers Finder v1.0.1. The tool is distributed for use only; its code is encrypted and may not be modified or redistributed without permission.

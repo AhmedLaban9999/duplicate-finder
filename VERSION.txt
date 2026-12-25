@@ -1,1 +1,1 @@
-Duplicate Customers Finder 1.0.0
+Duplicate Customers Finder 1.0.1
